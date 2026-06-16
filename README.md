@@ -12,3 +12,16 @@
 
 ## Trigger URL
 https://eo1m2h7g6xuhaya.m.pipedream.net/
+
+## Screenshots
+
+### Pipedream workflow diagram
+![Pipedream workflow diagram](screenshots/pipedream_workflow.png)
+
+### "We've received your order!" email
+!["We've received your order!" email](screenshots/order_received_email.png)
+
+### "Discount Unlocked" email
+!["Discount Unlocked" email](screenshots/discount_unlocked_email.png)
+
+
